@@ -1,1 +1,7 @@
+[
+  { "Pilot": Joak, "brand": "Toyota", "model": "Corolla", "year": 2025, "color": "Azul" },
+  { "Pilot": Lic, "brand": "Audi",  "model": "A4","year": 2015, "color": "Gris"  },
+  {"Pilot": Fer, "Brand": "Subaru", "model": "Forester", "2015", "color": "Blanco"},
+  {"Pilot": Chaquira, "Brand": "Chaquibaru", "model": "Chaquimovil", "2040", "color": "Rosa"},
+]
 
